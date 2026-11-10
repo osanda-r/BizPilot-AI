@@ -3,7 +3,6 @@ import {
   Check,
   ChevronRight,
   CircleHelp,
-  Command,
   LayoutDashboard,
   ListChecks,
   Menu,
@@ -134,9 +133,7 @@ export default function App() {
       )}
       <aside className={`sidebar ${mobileNav ? 'mobile-open' : ''}`}>
         <button className="brand" onClick={() => navigate('dashboard')} aria-label="BizPilot AI overview">
-          <span className="brand-symbol">
-            <Command size={23} strokeWidth={2.2} />
-          </span>
+          <img className="brand-symbol" src="/favicon.svg" alt="" />
           <span className="brand-wordmark">
             BizPilot<span>AI</span>
           </span>
