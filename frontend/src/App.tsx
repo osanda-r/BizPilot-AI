@@ -297,9 +297,7 @@ export default function App() {
           >
             <X size={20} />
           </button>
-          <span className="help-logo">
-            <Command size={27} />
-          </span>
+          <img className="help-logo" src="/favicon.svg" alt="" />
           <span className="eyebrow">A LITTLE GUIDANCE</span>
           <h2 id="help-title">Make yourself at home.</h2>
           <p>BizPilot brings customer messages, reply drafts, and order tasks into one calm workspace.</p>
